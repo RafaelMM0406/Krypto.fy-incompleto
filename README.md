@@ -19,4 +19,5 @@ Leandro Rodrigues — Desenvolvedor Web
 
 Pedro Henrique de Andrade Mota — Mídias Sociais
 
+
 Desenvolvido como parte do Trabalho de Conclusão de Curso da Etec Jorge Street.
