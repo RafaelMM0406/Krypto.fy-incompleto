@@ -11,9 +11,12 @@ Site final: kryptofy.pages.dev
 
 # Colaboradores
 Patrick Araujo dos Santos — Coordenador
+
 Vinícius Silvestre — Diretor Geral
 Rafael Marques — Desenvolvedor Web
+
 Leandro Rodrigues — Desenvolvedor Web
+
 Pedro Henrique de Andrade Mota — Mídias Sociais
 
 Desenvolvido como parte do Trabalho de Conclusão de Curso da Etec Jorge Street.
